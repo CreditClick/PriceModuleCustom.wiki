@@ -10,9 +10,9 @@ endif::[]
 image::https://ecom.creditclick.eu/logo_rounded_med.png[]
 https://www.creditclick.eu[www.creditclick.eu]
 
-== Installation Guide WooCommerce Price Module
+== Installation Guide Price Module
 :sectnums:
-This installation guide will help you setup the CreditClick Price Module in WooCommerce.
+This installation guide will help you setup the CreditClick Price Module in your platform.
 
 toc::[]
 
@@ -37,8 +37,6 @@ product offered costs at least € 250 and up to € 1,000.
 
 .Example of the Price Module
 image::images/example.png[]
-
-
 
 == Installing the Price Module
 In general, it’s easy to add the plugin to your webshop.
