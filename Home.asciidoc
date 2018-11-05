@@ -96,14 +96,15 @@ The `loadCreditClick()` call is not applicable for Angular, because the scripts 
 Therefore, we must handle it in a different way.
 
 . First, we declare an import to have a way into the CreditClick script:
-
++
 [source,typescript]
 ----
 declare var creditClick: any;
 ----
 
-. Then, we initiate the script once we know that the view is ready with loading. We found that the best event for this is the AfterViewInit call.
-
+. Then, we initiate the script once we know that the view is ready with loading.
+We found that the best event for this is the `AfterViewInit` call.
++
 [source,typescript]
 ----
 ngAfterViewInit(): void {
@@ -111,8 +112,8 @@ ngAfterViewInit(): void {
 }
 ----
 
-In general, certain updates cause a chain of events in Agular, if you update the total price of your shopping cart, for example.
-In this case the reload of our script should be delayed because Angular takes his time in updating variabeles.
+In general, certain updates cause a chain of events in Angular. For example, if you update the total price of your shopping cart.
+In this case the reload of the CreditClick script should be delayed because Angular takes time in updating variables.
 You can delay the reload call in the following way:
 
 [source,typescript]
