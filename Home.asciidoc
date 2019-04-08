@@ -33,7 +33,16 @@ and in the shopping cart ("Pay at once or pay X per month").
 The estimated cost per month is calculated automatically and is explained to the consumer in compliance with the local credit regulation.
 
 Please note that the CreditClick Price Module is only displayed on the product page when the
-product offered costs at least € 250 and up to € 1,000.
+product offered amount is within the limits of the country.
+
+|===
+|  | Minimum amount | Maximum amount
+
+| The Netherlands | € 250,- | € 1000,-
+
+| Germany  | € 150,- | € 5000,-
+|===
+
 
 .Example of the Price Module
 image::images/example.png[]
@@ -50,23 +59,27 @@ Normally the header is specified in one location. Please add the following lines
 [source,html,numbered]
 ----
 <head>
-    <script src="https://ecom.creditclick.eu/cc_nl.min.js"></script>
+    <script src="https://ecom.creditclick.eu/cc.min.js"></script>
     <script>loadCreditClick();</script>
 </head>
 ----
 
 The `loadCreditClick()` call will execute the button creation after the DOM is fully loaded.
 
-The button can be put anywhere inside the body tag. You only need to specify a `<div>` element with a `data-cc` attribute containing the price.
+The button can be put anywhere inside the body tag. You only need to specify a `<div>` element with a `data-cc` attribute containing the price and a `data-cc-country` attribute containing the country where you offer the loan.
 [IMPORTANT]
 ====
 The price needs to be specified in eurocents.
 ====
+[IMPORTANT]
+====
+The country is *not* specifying the language, its specifying the offered loans for this particular country.
+====
 
-.In this example we specify the amount of € 500,00
+.In this example we specify the amount of € 500,00 for the dutch market
 [source,html]
 ----
-<div data-cc="50000"></div>
+<div data-cc="50000" data-cc-country="nl"></div>
 ----
 
 === Angular 2+
@@ -77,7 +90,7 @@ As in general, you load the script in the head section of your page.
 [source,html,numbered]
 ----
 <head>
-    <script src="https://ecom.creditclick.eu/cc_nl.min.js"></script>
+    <script src="https://ecom.creditclick.eu/cc.min.js"></script>
 </head>
 ----
 
@@ -85,7 +98,7 @@ On the page where the button needs to appear you put:
 
 [source,javascript]
 ----
-<div [attr.data-cc]="cart.getTotalPrice()*100"></div>
+<div [attr.data-cc]="cart.getTotalPrice()*100" data-cc-country="nl"></div>
 ----
 
 To have a dynamic price, you can set it with the attribute `[attr.data-cc]` as show in the example above.
