@@ -83,7 +83,7 @@ The country is *not* specifying the language, its specifying the offered loans f
 ----
 
 === Angular 2+
-When you are working with Angular 2+, the content of your webpage is more dynamic, there are for example events that might change the value of elements.
+When you are working with Angular 2+, the content of your webpage is more dynamic. There are, for example, events that might change the value of elements.
 In general its wise to handle the script in the following way.
 As in general, you load the script in the head section of your page.
 
