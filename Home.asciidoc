@@ -67,19 +67,37 @@ Normally the header is specified in one location. Please add the following lines
 The `loadCreditClick()` call will execute the button creation after the DOM is fully loaded.
 
 The button can be put anywhere inside the body tag. You only need to specify a `<div>` element with a `data-cc` attribute containing the price and a `data-cc-country` attribute containing the country where you offer the loan.
+
+We also support an *optional* attribute `data-cc-decimal`. This attribute can be used when the price is not available in eurocents. We have support for both `.` and `,` as decimal separator.
+
 [IMPORTANT]
 ====
-The price needs to be specified in eurocents.
+Either the price needs to be specified in eurocents, or the decimal seperator needs to be sprecified.
 ====
 [IMPORTANT]
 ====
 The country is *not* specifying the language, its specifying the offered loans for this particular country.
 ====
 
-.In this example we specify the amount of € 500,00 for the dutch market
+==== Examples
+
+In this example we specify the amount of € 500,00 for the dutch market
 [source,html]
 ----
 <div data-cc="50000" data-cc-country="nl"></div>
+----
+'''
+In this example we specify the amount of € 500,95 for the dutch market with a decimal seperator
+[source,html]
+----
+<div data-cc="500.95" data-cc-country="nl" data-cc-decimal="."></div>
+----
+'''
+In this example we specify the amount of € 500,00 for the dutch market with a decimal seperator. Both ways below are supported.
+[source,html]
+----
+<div data-cc="500.00" data-cc-country="de" data-cc-decimal="."></div>
+<div data-cc="500" data-cc-country="de" data-cc-decimal="."></div>
 ----
 
 === Angular 2+
