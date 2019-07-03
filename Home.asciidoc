@@ -36,11 +36,11 @@ Please note that the CreditClick Price Module is only displayed on the product p
 product offered amount is within the limits of the country.
 
 |===
-|  | Minimum amount | Maximum amount
+|  | Minimum amount | Maximum amount | data-cc-country
 
-| The Netherlands | € 250,- | € 1000,-
+| The Netherlands | € 250,- | € 1000,- | nl
 
-| Germany  | € 150,- | € 5000,-
+| Germany  | € 150,- | € 5000,- | de
 |===
 
 
