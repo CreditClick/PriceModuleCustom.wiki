@@ -72,7 +72,7 @@ We also support an *optional* attribute `data-cc-decimal`. This attribute can be
 
 [IMPORTANT]
 ====
-Either the price needs to be specified in eurocents, or the decimal seperator needs to be sprecified.
+Either the price needs to be specified in eurocents, or the decimal seperator needs to be specified.
 ====
 [IMPORTANT]
 ====
