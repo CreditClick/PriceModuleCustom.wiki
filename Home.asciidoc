@@ -81,19 +81,19 @@ The country is *not* specifying the language, its specifying the offered loans f
 
 ==== Examples
 
-In this example we specify the amount of € 500,00 for the dutch market
+In this example we specify the amount of € 500,00 for the Dutch market
 [source,html]
 ----
 <div data-cc="50000" data-cc-country="nl"></div>
 ----
 '''
-In this example we specify the amount of € 500,95 for the dutch market with a decimal seperator
+In this example we specify the amount of € 500,95 for the Dutch market with a decimal seperator
 [source,html]
 ----
 <div data-cc="500.95" data-cc-country="nl" data-cc-decimal="."></div>
 ----
 '''
-In this example we specify the amount of € 500,00 for the dutch market with a decimal seperator. Both ways below are supported.
+In this example we specify the amount of € 500,00 for the German market with a decimal seperator. Both ways below are supported.
 [source,html]
 ----
 <div data-cc="500.00" data-cc-country="de" data-cc-decimal="."></div>
