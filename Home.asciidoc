@@ -7,8 +7,8 @@ ifdef::env-github[]
 :caution-caption: :fire:
 :warning-caption: :warning:
 endif::[]
-image::https://ecom.creditclick.eu/logo_rounded_med.png[]
-https://www.creditclick.eu[www.creditclick.eu]
+image::https://ecom.creditclick.com/logo_rounded_med.png[]
+https://www.creditclick.com[www.creditclick.com]
 
 == Installation Guide Price Module
 :sectnums:
@@ -56,7 +56,7 @@ Normally the header is specified in one location. Please add the following lines
 [source,html,numbered]
 ----
 <head>
-    <script src="https://ecom.creditclick.eu/cc.min.js"></script>
+    <script src="https://ecom.creditclick.com/cc.min.js"></script>
     <script>loadCreditClick();</script>
 </head>
 ----
@@ -105,7 +105,7 @@ As in general, you load the script in the head section of your page.
 [source,html,numbered]
 ----
 <head>
-    <script src="https://ecom.creditclick.eu/cc.min.js"></script>
+    <script src="https://ecom.creditclick.com/cc.min.js"></script>
 </head>
 ----
 
