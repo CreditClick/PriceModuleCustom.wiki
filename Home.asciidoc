@@ -7,7 +7,7 @@ ifdef::env-github[]
 :caution-caption: :fire:
 :warning-caption: :warning:
 endif::[]
-image::https://ecom.creditclick.eu/logo_rounded_med.png[]
+image::https://ecom.creditclick.eu/logo_rounded_med_ds.png[]
 https://www.creditclick.eu[www.creditclick.eu]
 
 == Installation Guide Price Module
@@ -43,9 +43,6 @@ product offered amount is within the limits of the country.
 | Germany  | € 150,- | € 5000,- | de
 |===
 
-
-.Example of the Price Module
-image::images/example.png[]
 
 == Installing the Price Module
 In general, it’s easy to add the plugin to your webshop.
