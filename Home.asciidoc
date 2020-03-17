@@ -148,3 +148,43 @@ var timer = Observable.timer(300);
 timer.subscribe(t => creditClick.init());
 ----
 
+=== Lightspeed eCom
+When you are using the Lightspeed eCom platform, we also have a solution for you.
+
+==== Install the Price Module
+To install the CreditClick Price Module, log in to your Lightspeed webshop administrator backend. Reachable via 'https://<yourshop>/admin'
+
+. Go to *Design* -> *Theme Editor* -> *Theme Editor*.
+
+. Click on the *custom.rain* link and add the following line to the template script. Please add *before* ```</head>```
++
+[source,javascript]
+----
+<script src="https://ecom.creditclick.com/cc.min.js"></script>
+----
++
+.Add Script to *custom.rain*
+image::images/lightspeed1.png[]
+
+. Click *Save*
+
++
+[IMPORTANT]
+====
+If you are using both including VAT and excluding VAT in your shop, then use ```{{product.price.price_incl}}``` in example below
+====
+. Click on the *product.rain* link and find the line with ```<div class="price-wrap```. Please add the following lines *after* the line which looks like ```<span class="price" style="line-height: 30px;">{{ product.price.price | money }}</span>```
++
+[source,javascript,numbered]
+----
+<div data-cc="{{product.price.price}}" data-cc-country="nl" data-cc-decimal="."></div>
+<script>loadCreditClick();</script>
+----
++
+.Add Script to *custom.rain*
+image::images/lightspeed2.png[]
+
+. Click *Save*
+
+==== Done!
+You should have the price module on your product page's. Please be aware, it only shows up when the amount is within the limit of the country (see *Introduction* above).
